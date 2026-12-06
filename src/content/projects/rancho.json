@@ -1,0 +1,452 @@
+{
+  "slug": "rancho",
+  "year": "2026",
+  "role": {
+    "pt": "Design Engineer (UX/UI)",
+    "en": "Design Engineer (UX/UI)"
+  },
+  "title": "Rancho",
+  "tagline": {
+    "pt": "App para a compra do mês: planeje a lista em casa e saiba no corredor quanto ainda pode gastar.",
+    "en": "An app for the monthly grocery run: plan the list at home and know in the aisle how much is left to spend."
+  },
+  "tags": [
+    "Mobile",
+    "Finanças pessoais",
+    "Design System"
+  ],
+  "image": "/projects/rancho/capa-card-v2.webp",
+  "imageAlt": {
+    "pt": "Capa do projeto Rancho",
+    "en": "Rancho project cover"
+  },
+  "size": "lg",
+  "content": {
+    "cover": {
+      "src": "/projects/rancho/capa.webp",
+      "alt": {
+        "pt": "Capa do projeto Rancho: logo e o app aberto no iPhone",
+        "en": "Rancho project cover: logo and the app open on an iPhone"
+      }
+    },
+    "backCover": {
+      "enabled": true,
+      "src": "/projects/rancho/contra-capa.webp",
+      "alt": {
+        "pt": "Telas do Rancho em vários iPhones, nos modos claro e escuro",
+        "en": "Rancho screens on several iPhones, in light and dark mode"
+      }
+    },
+    "accentColor": "#8EE20F",
+    "projectUrl": "https://rancho.dylan-dsgner.workers.dev/",
+    "about": {
+      "enabled": true,
+      "body": {
+        "pt": "Rancho acompanha a compra do mês no mercado: planejar a lista em casa, controlar o saldo do orçamento no corredor, sem calculadora, e aprender com o fechamento. “Rancho” é como muita gente no Brasil chama essa compra grande.\n\nProjeto autoral, nascido da minha rotina com minha noiva. Conduzi sozinho do problema ao app funcionando: UX, identidade, design system e front-end em Expo.",
+        "en": "Rancho follows the monthly grocery run: plan the list at home, track the budget balance in the aisle, without a calculator, and learn from the wrap-up. “Rancho” is what many people in Brazil call this big shop.\n\nA personal project, born from my routine with my fiancée. I ran it solo from the problem to a working app: UX, identity, design system and an Expo front end."
+      }
+    },
+    "facts": {
+      "enabled": true,
+      "duration": {
+        "pt": "",
+        "en": ""
+      },
+      "platform": {
+        "pt": "Mobile, web app instalável (PWA) no iPhone",
+        "en": "Mobile, installable web app (PWA) on iPhone"
+      },
+      "team": {
+        "pt": "Solo, ponta a ponta",
+        "en": "Solo, end to end"
+      },
+      "tools": [
+        "Figma",
+        "Expo",
+        "React Native",
+        "TypeScript"
+      ]
+    },
+    "challenge": {
+      "enabled": true,
+      "headline": {
+        "pt": "Lembrar do que comprar e saber, a todo momento, quanto ainda dá para gastar.",
+        "en": "Remembering what to buy and knowing, at every moment, how much is left to spend."
+      },
+      "body": {
+        "pt": "Mapeando a jornada Planejar → Comprar → Aprender, a maior dor apareceu durante a compra, não no planejamento.",
+        "en": "Mapping the Plan → Shop → Learn journey showed the biggest pain is during the shop, not in the planning."
+      },
+      "items": [
+        {
+          "title": {
+            "pt": "Esquecimento de produtos",
+            "en": "Forgotten products"
+          },
+          "body": {
+            "pt": "Itens que faltavam só eram notados em casa.",
+            "en": "Missing items were only noticed back home."
+          }
+        },
+        {
+          "title": {
+            "pt": "Cálculo manual",
+            "en": "Manual math"
+          },
+          "body": {
+            "pt": "Calculadora no corredor: 12 × R$ 5,99 virava subtotal, print e nova soma.",
+            "en": "A calculator in the aisle: 12 × R$ 5.99 meant a subtotal, a screenshot and a new sum."
+          }
+        },
+        {
+          "title": {
+            "pt": "Ferramentas desconectadas",
+            "en": "Disconnected tools"
+          },
+          "body": {
+            "pt": "Lista nas notas, conta na calculadora: planejar e comprar não se conectavam.",
+            "en": "List in notes, math in the calculator: planning and shopping never connected."
+          }
+        }
+      ]
+    },
+    "results": {
+      "enabled": true,
+      "body": {
+        "pt": "Entregas do projeto até aqui. Ainda sem entrevistas ou testes de usabilidade: são os próximos passos.",
+        "en": "What the project has delivered so far. No interviews or usability tests yet: those are the next steps."
+      },
+      "metrics": [
+        {
+          "value": "9",
+          "label": {
+            "pt": "Fluxos desenhados, cada tela em modo claro e escuro",
+            "en": "Flows designed, every screen in light and dark mode"
+          }
+        },
+        {
+          "value": "40",
+          "label": {
+            "pt": "Cores semânticas no design system Onda, ligadas ao código por tokens",
+            "en": "Semantic colors in the Onda design system, linked to code through tokens"
+          }
+        },
+        {
+          "value": "8 → 6",
+          "label": {
+            "pt": "Perguntas “Como poderíamos” agrupadas em 6 grupos de solução",
+            "en": "“How might we” questions grouped into 6 solution groups"
+          }
+        },
+        {
+          "value": "2,4:1",
+          "label": {
+            "pt": "Contraste do branco sobre o limão: reprovado, então o botão usa texto escuro",
+            "en": "White on lime contrast: a fail, so the button uses dark text"
+          }
+        }
+      ],
+      "highlights": [
+        {
+          "title": {
+            "pt": "O saldo é o herói",
+            "en": "The balance is the hero"
+          },
+          "body": {
+            "pt": "Concorrentes somam o total; o Rancho põe o saldo no centro, com orçamento obrigatório.",
+            "en": "Competitors add up the total; Rancho puts the balance at the center, with a required budget."
+          }
+        },
+        {
+          "title": {
+            "pt": "Conta que sempre fecha",
+            "en": "Math that always adds up"
+          },
+          "body": {
+            "pt": "Preço × quantidade com subtotal automático, valores em centavos inteiros e alertas antes do caixa.",
+            "en": "Price × quantity with an automatic subtotal, amounts in whole cents and alerts before checkout."
+          }
+        },
+        {
+          "title": {
+            "pt": "Restrições viraram design",
+            "en": "Constraints became design"
+          },
+          "body": {
+            "pt": "Sem lojas e sem Mac, o app virou um PWA instalável no iPhone.",
+            "en": "No app stores and no Mac, so the app became an installable PWA on iPhone."
+          }
+        }
+      ]
+    },
+    "personas": {
+      "enabled": true,
+      "body": {
+        "pt": "Persona ilustrativa, baseada no meu contexto e não em pesquisa.",
+        "en": "An illustrative persona, based on my own context, not on research."
+      },
+      "items": [
+        {
+          "name": "Fernanda Kamilly",
+          "role": {
+            "pt": "Divide a compra do mês com o parceiro e controla o orçamento",
+            "en": "Shares the monthly shop with her partner and manages the budget"
+          },
+          "meta": {
+            "pt": "23 anos · Compra grande 1 a 2 vezes por mês",
+            "en": "23 years old · Big shop 1 to 2 times a month"
+          },
+          "bio": {
+            "pt": "Monta a lista olhando a despensa e soma tudo na calculadora do celular no mercado.",
+            "en": "Builds the list from the pantry and adds everything up on the phone calculator at the store."
+          },
+          "frustrations": {
+            "pt": "Esquece produtos e só percebe em casa\nPerde o total entre carrinho e calculadora\nLista e conta em apps diferentes",
+            "en": "Forgets products and only notices at home\nLoses the total between cart and calculator\nList and math in different apps"
+          },
+          "goals": {
+            "pt": "Saber quanto ainda pode gastar\nFechar dentro do orçamento sem fazer contas\nPlanejar a lista com o parceiro",
+            "en": "Know how much is left to spend\nStay within budget without doing math\nPlan the list with her partner"
+          },
+          "quote": {
+            "pt": "Quero saber quanto ainda posso gastar sem largar o carrinho para fazer conta.",
+            "en": "I want to know how much I can still spend without leaving the cart to do math."
+          }
+        }
+      ]
+    },
+    "foundations": {
+      "enabled": true,
+      "body": {
+        "pt": "Variáveis no Figma: escalas tonais em OKLCH, 40 cores semânticas em claro e escuro (escuro em cacau), 15 estilos de texto com a família Amount para valores, grade de 4 px e raios arredondados.",
+        "en": "Figma variables: OKLCH tonal scales, 40 semantic colors in light and dark (dark in cocoa), 15 text styles with the Amount family for values, a 4 px grid and rounded radii."
+      },
+      "images": [
+        {
+          "src": "/projects/rancho/foundations-01.png",
+          "alt": {
+            "pt": "Cores primitivas e semânticas, modos claro e escuro",
+            "en": "Primitive and semantic colors, light and dark modes"
+          }
+        },
+        {
+          "src": "/projects/rancho/foundations-02.png",
+          "alt": {
+            "pt": "Tipografia",
+            "en": "Typography"
+          }
+        },
+        {
+          "src": "/projects/rancho/foundations-03.png",
+          "alt": {
+            "pt": "Espaçamentos",
+            "en": "Spacing"
+          }
+        },
+        {
+          "src": "/projects/rancho/foundations-04.png",
+          "alt": {
+            "pt": "Raio",
+            "en": "Radius"
+          }
+        }
+      ]
+    },
+    "product": {
+      "enabled": true,
+      "body": {
+        "pt": "Fluxos em claro e escuro, da entrada ao PWA instalado. O destaque é “No mercado”: Pendentes e No carrinho, prévia do cálculo e o saldo sempre visível, com alertas de orçamento.",
+        "en": "Flows in light and dark, from onboarding to the installed PWA. The highlight is “In the store”: Pending and In the cart, a calculation preview and the balance always visible, with budget alerts."
+      },
+      "images": [
+        {
+          "src": "/projects/rancho/telas-01.png",
+          "alt": {
+            "pt": "Boas-vindas",
+            "en": "Welcome"
+          }
+        },
+        {
+          "src": "/projects/rancho/telas-02.png",
+          "alt": {
+            "pt": "Criar conta, com estados de validação",
+            "en": "Create account, with validation states"
+          }
+        },
+        {
+          "src": "/projects/rancho/telas-04.png",
+          "alt": {
+            "pt": "No mercado: Pendentes, No carrinho e alertas de orçamento",
+            "en": "In the store: Pending, In the cart and budget alerts"
+          }
+        },
+        {
+          "src": "/projects/rancho/telas-05.png",
+          "alt": {
+            "pt": "Fechamento da compra",
+            "en": "Shop wrap-up"
+          }
+        },
+        {
+          "src": "/projects/rancho/telas-06.png",
+          "alt": {
+            "pt": "Meu perfil",
+            "en": "My profile"
+          }
+        },
+        {
+          "src": "/projects/rancho/telas-03.png",
+          "alt": {
+            "pt": "PWA: instalar o app",
+            "en": "PWA: install the app"
+          }
+        },
+        {
+          "src": "/projects/rancho/mockup-1.webp",
+          "alt": {
+            "pt": "O Rancho em uso no corredor do mercado",
+            "en": "Rancho in use in the supermarket aisle"
+          }
+        },
+        {
+          "src": "/projects/rancho/mockup-3.webp",
+          "alt": {
+            "pt": "Peça de divulgação: use enquanto faz sua compra do mês",
+            "en": "Promo piece: use it while doing your monthly shop"
+          }
+        },
+        {
+          "src": "/projects/rancho/mockup-2.webp",
+          "alt": {
+            "pt": "Marca e app nos modos claro e escuro",
+            "en": "Brand and app in light and dark mode"
+          }
+        },
+        {
+          "src": "/projects/rancho/mockup-4.webp",
+          "alt": {
+            "pt": "Peça de divulgação: instale o app",
+            "en": "Promo piece: install the app"
+          }
+        }
+      ]
+    },
+    "research": {
+      "enabled": true,
+      "body": {
+        "pt": "Mural de UX Reasoning no Figma: jornada, proto persona, JTBD, concorrentes (Listonic, AnyList, Bring!), “Como poderíamos”, escopo do MVP, decisões e backlog. Insight central: nenhum concorrente põe o saldo do orçamento como herói.",
+        "en": "A UX Reasoning board in Figma: journey, proto persona, JTBD, competitors (Listonic, AnyList, Bring!), “How might we”, MVP scope, decisions and backlog. Core insight: no competitor makes the budget balance the hero."
+      },
+      "images": [
+        {
+          "src": "/projects/rancho/pesquisa-01.png",
+          "alt": {
+            "pt": "Empatia: perguntas principais e jornada da compra do mês",
+            "en": "Empathy: key questions and the monthly shop journey"
+          }
+        },
+        {
+          "src": "/projects/rancho/pesquisa-02.png",
+          "alt": {
+            "pt": "Definição: proto persona, Jobs to be Done, problema e concorrentes",
+            "en": "Definition: proto persona, Jobs to be Done, problem and competitors"
+          }
+        },
+        {
+          "src": "/projects/rancho/pesquisa-03.png",
+          "alt": {
+            "pt": "Ideação: benchmarking, Como poderíamos e grupos de solução",
+            "en": "Ideation: benchmarking, How might we and solution groups"
+          }
+        },
+        {
+          "src": "/projects/rancho/pesquisa-04.png",
+          "alt": {
+            "pt": "Escopo do MVP, decisões de design e restrições",
+            "en": "MVP scope, design decisions and constraints"
+          }
+        },
+        {
+          "src": "/projects/rancho/pesquisa-05.png",
+          "alt": {
+            "pt": "Backlog de telas",
+            "en": "Screens backlog"
+          }
+        },
+        {
+          "src": "/projects/rancho/pesquisa-06.png",
+          "alt": {
+            "pt": "Funcionalidades necessárias por tela",
+            "en": "Required features per screen"
+          }
+        }
+      ]
+    },
+    "designSystem": {
+      "enabled": true,
+      "body": {
+        "pt": "O Onda cresceu com as telas, sem componentes “por via das dúvidas”. As variáveis do Figma viram tokens do app via JSON, com os mesmos nomes nos dois lados.",
+        "en": "Onda grew with the screens, with no “just in case” components. Figma variables become app tokens through JSON, with the same names on both sides."
+      },
+      "images": [
+        {
+          "src": "/projects/rancho/design-system-01.png",
+          "alt": {
+            "pt": "Ação",
+            "en": "Action"
+          }
+        },
+        {
+          "src": "/projects/rancho/design-system-02.png",
+          "alt": {
+            "pt": "Navegação",
+            "en": "Navigation"
+          }
+        },
+        {
+          "src": "/projects/rancho/design-system-03.png",
+          "alt": {
+            "pt": "Formulário",
+            "en": "Form"
+          }
+        },
+        {
+          "src": "/projects/rancho/design-system-04.png",
+          "alt": {
+            "pt": "Conteúdo",
+            "en": "Content"
+          }
+        },
+        {
+          "src": "/projects/rancho/design-system-05.png",
+          "alt": {
+            "pt": "Display de dados",
+            "en": "Data display"
+          }
+        },
+        {
+          "src": "/projects/rancho/design-system-06.png",
+          "alt": {
+            "pt": "Feedback",
+            "en": "Feedback"
+          }
+        },
+        {
+          "src": "/projects/rancho/design-system-07.png",
+          "alt": {
+            "pt": "Utilidades: logo, ícones e divisor",
+            "en": "Utilities: logo, icons and divider"
+          }
+        }
+      ]
+    },
+    "videos": {
+      "enabled": false,
+      "body": {
+        "pt": "",
+        "en": ""
+      },
+      "items": []
+    }
+  }
+}

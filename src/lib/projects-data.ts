@@ -1,5 +1,6 @@
 import auge from "@/content/projects/auge.json";
 import askray from "@/content/projects/askray.json";
+import rancho from "@/content/projects/rancho.json";
 import ellysium from "@/content/projects/ellysium.json";
 import gestaoAVista from "@/content/projects/gestao-a-vista.json";
 import contasco from "@/content/projects/contasco.json";
@@ -23,6 +24,7 @@ export const projects: Project[] = [
   auge,
   askray,
   ellysium,
+  rancho,
   gestaoAVista,
   contasco,
   taskfy,

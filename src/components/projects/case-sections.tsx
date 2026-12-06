@@ -55,6 +55,8 @@ const CASE_TOOL_LOGOS: Record<string, { slug: string; source?: BrandLogoSource }
   elementor: { slug: "elementor" },
   storybook: { slug: "storybook" },
   "claude code": { slug: "claude" },
+  // Simple Icons has no separate React Native mark; it shares React's.
+  "react native": { slug: "react" },
 };
 
 /** Maps a tool name to its logo: the picker's known tools first, then the
