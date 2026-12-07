@@ -4,7 +4,6 @@ import rancho from "@/content/projects/rancho.json";
 import ellysium from "@/content/projects/ellysium.json";
 import gestaoAVista from "@/content/projects/gestao-a-vista.json";
 import contasco from "@/content/projects/contasco.json";
-import taskfy from "@/content/projects/taskfy.json";
 import moonBase from "@/content/projects/moon-base.json";
 import pronto from "@/content/projects/pronto.json";
 
@@ -23,11 +22,10 @@ export * from "@/lib/project-types";
 export const projects: Project[] = [
   auge,
   askray,
-  ellysium,
   rancho,
+  ellysium,
   gestaoAVista,
   contasco,
-  taskfy,
   moonBase,
   pronto,
 ] as Project[];
